@@ -133,7 +133,7 @@
 									"type": "DatasetReference",
 									"parameters": {
 										"folder": {
-											"value": "@concat('healthcare/sql/',pipeline().RunId,'/',item().table_name)  ",
+											"value": "@concat('healthcare/',pipeline().RunId,'/',item().table_name)  ",
 											"type": "Expression"
 										}
 									}
@@ -256,7 +256,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/sonalivairale2113@gmail.com/01_Bronze_Ingestion",
+					"notebookPath": "/Users/sonalivairale2113@gmail.com/bronze_ingestio",
 					"baseParameters": {
 						"batch_id": {
 							"value": "@pipeline().RunId",
