@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "Ash-adf-healthcare"
+		},
+		"AzureDatabricks_ls_accessToken": {
+			"value": ""
+		},
+		"ls_ashhealthcare_adls_accountKey": {
+			"value": ""
+		},
+		"ls_ashhealthcare_sql_password": {
+			"value": ""
+		},
+		"AzureDatabricks_ls_properties_typeProperties_existingClusterId": {
+			"value": "1128-073634-mfu5klm3"
+		},
+		"ls_ashhealthcare_adls_properties_typeProperties_url": {
+			"value": "https://ash1adlshealthcare.dfs.core.windows.net/"
+		},
+		"ls_ashhealthcare_sql_properties_typeProperties_server": {
+			"value": "ash-sqlserver-healthcare-project.database.windows.net"
+		},
+		"ls_ashhealthcare_sql_properties_typeProperties_database": {
+			"value": "Ash_sqldb_healthcare"
+		},
+		"ls_ashhealthcare_sql_properties_typeProperties_userName": {
+			"value": "ashwini"
+		}
+	}
+}
