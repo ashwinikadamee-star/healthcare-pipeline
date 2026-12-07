@@ -1,0 +1,13 @@
+{
+	"name": "ds_ashhealthcare_sql",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_ashhealthcare_sql",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
